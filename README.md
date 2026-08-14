@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 ### 👋 Welcome to Henry Lin's GitHub
 
-I’m a final-year **Software Engineering student at The University of Queensland** passionate about bringing ideas to life and making an impact in the world.  
+**Software Engineering graduate at The University of Queensland** passionate about bringing ideas to life and making an impact in the world.  
 When I'm not doing pest control or making dreams come true, I’m usually experimenting with **LLMs**, **3D printing**, **bouldering**, **lifting weights**, or **trying out new tech**.
 
 ---
