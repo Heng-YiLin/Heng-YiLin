@@ -35,7 +35,6 @@ When I'm not doing pest control or making dreams come true, I’m usually experi
 ---
 
 ### 📫 Get in Touch
-- **Email:** [henrylin1207@gmail.com](mailto:henrylin1207@gmail.com)  
 - **LinkedIn:** [hengyi-lin](https://www.linkedin.com/in/hengyi-lin)
 
 ---
